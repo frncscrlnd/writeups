@@ -21,7 +21,7 @@ the syntax for our login will be:
 
 `ssh -p 2220 -i sshkey.private bandit14@bandit.labs.overthewire.org`
 
-However, after doing so, our login attempt is rehected because `Permissions 0640 for 'sshkey.private' are too open.`. This means that we need to change our files permissions with `chmod g-r sshkey.private` or `chmod 600 sshkey.private`.
+However, after doing so, our login attempt is rehected because `Permissions 0640 for 'sshkey.private' are too open.`. This means that we need to change our file's permissions with `chmod g-r sshkey.private` or `chmod 600 sshkey.private`.
 
 Login again.
 
