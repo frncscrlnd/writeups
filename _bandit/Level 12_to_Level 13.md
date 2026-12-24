@@ -19,7 +19,7 @@ I renamed it `hexdata` since our file is still a hexdump. We now need to convert
 
 `xxd -r hexdata.txt zipdata` (where zipdata is the name of the new file).
 
-We can now move on to decompressing the file. Before decompressing we need to know which decompression we need, and we can do this by looking at the hexdump: `xxd hexdata` will give us the hexdump, which starts with `1F 8B`. We can compare this with a [list of all file signatures](https://en.wikipedia.org/wiki/List_of_file_signatures) adn finally find out that this is `gzip`'s file signature. So, first, we have to rename our zipdata file to zipdata.gz with `mv zipdata zipdata.gzV (`gz` is gzip's file extension). Then. we'll use the compressing program gzip; with this program you can compress a file with `gzip file.txt` and decompress it with `gzip -d file.txt.gz` or `gunzip file.txt.gz`. In our case we'll have to use:
+We can now move on to decompressing the file. Before decompressing we need to know which decompression we need, and we can do this by looking at the hexdump: `xxd hexdata` will give us the hexdump, which starts with `1F 8B`. We can compare this with a [list of all file signatures](https://en.wikipedia.org/wiki/List_of_file_signatures) adn finally find out that this is `gzip`'s file signature. So, first, we have to rename our zipdata file to zipdata.gz with `mv zipdata zipdata.gz` (`gz` is gzip's file extension). Then. we'll use the compressing program gzip; with this program you can compress a file with `gzip file.txt` and decompress it with `gzip -d file.txt.gz` or `gunzip file.txt.gz`. In our case we'll have to use:
 
 `gzip -d zipdata`
 
@@ -51,7 +51,7 @@ Running `xxd` on the resulting `data6.bin.out` file allows us to find out that i
 
 `xxd` on the resulting `data8.bin` returns gzip's file signature again. Let' rename our file with `mv data8.bin data8.gz`, then decompress it with:
 
-`gzip -d file8.gz`
+`gzip -d data8.gz`
 
 Running `cat data8` returns our password:
 
