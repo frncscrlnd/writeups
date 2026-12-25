@@ -11,7 +11,7 @@ After logging in with
 
 Password: `FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn`
 
-we can see the `sshkey.private` private ssh key by running `ls` on the home directory. According to the game, we have to access the next level [Level 14 → Level 15]({{ site.baseurl }}/bandit/level-14_to_level-15) by logging in via ssh key to the bandit14 user on the localhost machine. Since we already have the private key, we can copy it to our machine by opening another shell and using `scp`:
+we can see the `sshkey.private` private ssh key by running `ls` on the home directory. According to the game, we have to access the next level [Level 14 → Level 15]({{ site.baseurl }}/bandit/Level-14_to_Level-15) by logging in via ssh key to the bandit14 user on the localhost machine. Since we already have the private key, we can copy it to our machine by opening another shell and using `scp`:
 
 `scp -P 2220 bandit13@bandit.labs.overthewire.org:/home/bandit13/sshkey.private .`
 
