@@ -13,7 +13,7 @@ Password: `gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8`
 
 the game tells us that a daemon is listening on port 30002 that will print back the password for bandit25 if given the password for bandit 24 followed by a 4 digit pin-code (that we will have to bruteforce). 
 
-Let's look at the script the daemon is running by connecting via netcat like we did in [Level 14 → Level 15]({{ site.baseurl }}/bandit/level-14_to_level-15):
+Let's look at the script the daemon is running by connecting via netcat like we did in [Level 14 → Level 15]({{ site.baseurl }}/bandit/Level-14_to_Level-15):
 
 `nc localhost 30002`
 
@@ -27,7 +27,7 @@ This means that we need to write a script that sends the password for bandit24 a
 
 Let's write our script:
 
-```
+```bash
 #!/bin/bash
 
 for i in {0000..9999}
@@ -55,15 +55,15 @@ By using `cat res.txt` we can see that all failed attempts return the same messa
 Wrong! Please enter the correct current password and pincode. Try again.
 ```
 
-This means that we can get the password by using sort, just like we did in [Level 8 → Level 9]({{ site.baseurl }}/bandit/level-8_to_level-9) and grep, like we did in [Level 7 → Level 8]({{ site.baseurl }}/bandit/level-7_to_level-8) to filter out lines that contain a certain word:
+This means that we can get the password by using sort, just like we did in [Level 8 → Level 9]({{ site.baseurl }}/bandit/Level-8_to_Level-9) and grep, like we did in [Level 7 → Level 8]({{ site.baseurl }}/bandit/Level-7_to_Level-8) to filter out lines that contain a certain word:
 
-```
+```bash
 sort res.txt | grep -v "again"
 ```
 
-or we could also use `uniq -u`, as we did, again, in [Level 7 → Level 8]({{ site.baseurl }}/bandit/level-7_to_level-8)
+or we could also use `uniq -u`, as we did, again, in [Level 7 → Level 8]({{ site.baseurl }}/bandit/Level-7_to_Level-8)
 
-```
+```bash
 uniq -u res.txt
 ```
 
