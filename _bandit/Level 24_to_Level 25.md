@@ -55,7 +55,7 @@ By using `cat res.txt` we can see that all failed attempts return the same messa
 Wrong! Please enter the correct current password and pincode. Try again.
 ```
 
-This means that we can get the password by using sort, just like we did in [Level 8 → Level 9]({{ site.baseurl }}/bandit/Level-8_to_Level-9) and grep, like we did in [Level 7 → Level 8]({{ site.baseurl }}/bandit/Level-7_to_Level-8) to filter out lines that contain a certain word:
+This means that we can get the password by using `sort`, just like we did in [Level 8 → Level 9]({{ site.baseurl }}/bandit/Level-8_to_Level-9) and grep, like we did in [Level 7 → Level 8]({{ site.baseurl }}/bandit/Level-7_to_Level-8) to filter out lines that contain a certain word:
 
 ```bash
 sort res.txt | grep -v "again"
