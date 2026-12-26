@@ -8,7 +8,7 @@ order: 17
 
 After logging in with 
 
-`ssh bandit15@bandit.labs.overthewire.org -p 2220`
+`ssh bandit16@bandit.labs.overthewire.org -p 2220`
 
 Password: `kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx`
 
