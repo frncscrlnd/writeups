@@ -7,7 +7,9 @@ order: 25
 # [Level 24 → Level 25](https://overthewire.org/wargames/bandit/bandit25.html)
 After logging in with 
 
-`ssh bandit24@bandit.labs.overthewire.org -p 2220`
+```bash
+ssh bandit24@bandit.labs.overthewire.org -p 2220
+```
 
 Password: `gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8`
 
@@ -15,7 +17,9 @@ the game tells us that a daemon is listening on port 30002 that will print back 
 
 Let's look at the script the daemon is running by connecting via netcat like we did in [Level 14 → Level 15]({{ site.baseurl }}/bandit/Level-14_to_Level-15):
 
-`nc localhost 30002`
+```bash 
+nc localhost 30002
+```
 
 This will return the script's description:
 
