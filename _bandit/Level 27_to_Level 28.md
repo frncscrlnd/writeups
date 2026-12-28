@@ -22,7 +22,7 @@ sudo apt install git
 git clone ssh://bandit27-git@bandit.labs.overthewire.org:2220/home/bandit27-git/repo
 ```
 
-Once we've put the password (STJLJBRRphMxKB392CT4iOr5CbzPU9ER) in, we can `cd` inside of it with `cd repo` and then, after listing all files with `ls`, read the `README` file with `cat README`. This will return:
+Once we've put the password (`STJLJBRRphMxKB392CT4iOr5CbzPU9ER`) in, we can `cd` inside of it with `cd repo` and then, after listing all files with `ls`, read the `README` file with `cat README`. This will return:
 
 ```
 The password to the next level is: 
