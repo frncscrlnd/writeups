@@ -9,7 +9,7 @@ order: 26
 After trying to log in with the private key ([Level 16 → Level 17]({{ site.baseurl }}/bandit/Level-16_to_Level-17) for reference) we realize that the server automatically closes the connection:
 
 ```bash
-└─$ ssh -p 2220 -i bandit26.sshkey bandit26@bandit.labs.overthewire.org 
+ssh -p 2220 -i bandit26.sshkey bandit26@bandit.labs.overthewire.org 
 ```
 
 ```
@@ -160,5 +160,42 @@ This means that the script executes the [`more`](https://en.wikipedia.org/wiki/M
  | |_) | (_| | | | | (_| | | |_ / /| (_) |
  |_.__/ \__,_|_| |_|\__,_|_|\__|____\___/ 
  ```
+ 
+ However, `more` is [executed in non-interactive mode](https://stackoverflow.com/questions/43372743/more-command-from-background-thread#1). This happens when `stdin` (the input source) isn't a terminal. In order to run `more` in interactive mode, first shrink the window in which it is executed:
+ 
+![shrinked terminal]({{ site.baseurl }}/assets/images/botw/shrink.png)
+ 
+ Once it has been shrinked, try to login again:
+ 
+```bash
+ ssh -p 2220 -i bandit26.sshkey bandit26@bandit.labs.overthewire.org 
+```
+And then the password. You'll see that `more` is in interactive mode now:
 
-   
+![interactive more]({{ site.baseurl }}/assets/images/botw/interactive.png)
+
+This means that we can now [press `v` to start an editor](https://www.man7.org/linux/man-pages/man1/more.1.html). Specifically, this will open `vim`. This will ask you to confirm:
+
+![confirmation]({{ site.baseurl }}/assets/images/botw/confirm.png)
+
+Just press Enter. You are now in `vim`. Normalyy, you can get a shell from `vim` by typing `:shell`. However, since the default shell is `/usr/bin/showtext`, typing `:shell` will only result in the `text.txt` file being shown in `more` again. We first must set another shell path with:
+
+```
+:set shell=/bin/bash
+```
+
+and then 
+
+```
+:shell
+```
+
+We now have a shell and can read the bandit26 user password with:
+
+```bash
+cat /etc/bandi_pass/bandit26
+```
+
+This will return:
+
+>jHdv2ELQhT22BkprMNDjybZDAkw1zeBJ
