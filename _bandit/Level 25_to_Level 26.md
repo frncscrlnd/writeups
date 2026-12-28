@@ -193,7 +193,7 @@ and then
 We now have a shell and can read the bandit26 user password with:
 
 ```bash
-cat /etc/bandi_pass/bandit26
+cat /etc/bandit_pass/bandit26
 ```
 
 This will return:
