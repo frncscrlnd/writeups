@@ -75,7 +75,7 @@ This will return all branches, even remote ones:
   remotes/origin/sploits-dev
 ```
 
-This means that there are 3 other branches. Let's look into the second one with:
+This means that there are 2 other branches. Let's look into the second one with:
 
 ```bash
 git switch dev
