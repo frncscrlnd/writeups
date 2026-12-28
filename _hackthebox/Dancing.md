@@ -33,7 +33,7 @@ This Starting Point Hack The Box machine about the SMB (Samba) protocol walks us
 
 *What port does SMB use to operate at?*
 
-Server Message Block runs by defualt at [port([]](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
+Server Message Block runs by defualt at [port](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 
 >445
 
