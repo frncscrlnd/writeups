@@ -170,7 +170,7 @@ This means that the script executes the [`more`](https://en.wikipedia.org/wiki/M
 ```bash
  ssh -p 2220 -i bandit26.sshkey bandit26@bandit.labs.overthewire.org 
 ```
-And then the password. You'll see that `more` is in interactive mode now:
+You'll see that `more` is in interactive mode now:
 
 ![interactive more]({{ site.baseurl }}/assets/images/botw/interactive.png)
 
