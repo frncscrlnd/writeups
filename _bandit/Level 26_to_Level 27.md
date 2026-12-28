@@ -42,6 +42,4 @@ This looks exactly like what we've seen in [Level 19 → Level 20]({{ site.baseu
 
 This will return:
 
-```
-STJLJBRRphMxKB392CT4iOr5CbzPU9ER
-```
+> `STJLJBRRphMxKB392CT4iOr5CbzPU9ER`
