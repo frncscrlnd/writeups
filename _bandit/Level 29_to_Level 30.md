@@ -12,6 +12,8 @@ Just like we did in [Level 27 → Level 28]({{ site.baseurl }}/bandit/Level-27_t
 git clone ssh://bandit29-git@bandit.labs.overthewire.org:2220/home/bandit29-git/repo
 ```
 
+Then, type the password: `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
+
 However, running `ls` will return only `README.md` and reading its content with `cat README.md` will only return:
 
 ```
