@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit3@bandit.labs.overthewire.org -p 2220`
 
-Password: `MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx`
+Password: `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
 
 that the game tells us that the file we're looking for is hidden in the inhere directory.
 `ls` tells us we are in the same directory as the `inhere` directory, let's move to id with `cd inhere`.
@@ -20,4 +20,4 @@ This command tells us there is a `...Hiding-From-You` file in this directory; le
 
 The password is:
 
-> `2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ`
+> `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`

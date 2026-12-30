@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit23@bandit.labs.overthewire.org -p 2220`
 
-Password: `0Zf11ioIjMVN551jX3CmStKLYqjk54Ga`
+Password: `gKXDTAXnIz3OBxiPjRZ2uqutUlPZrBsw`
 
 we find out that, just like in [Level 22 → Level 23]({{ site.baseurl }}/bandit/level-21_to_level-22), a program is running automatically at regular intervals from cron, the time-based job scheduler.
 
@@ -69,4 +69,4 @@ Now we need to move the script into `/var/spool/bandit24/foo`: `cp password.sh /
 
 After doing this, we just need to check the password.sh file (`cat password.sh`) until we get the password:
 
-> `gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8`
+> `hVQMk3lJNsmQ7VF3ubyrNNBom7BOgVXv`

@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit18@bandit.labs.overthewire.org -p 2220`
 
-Password: `x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO`
+Password: `OQxXZjELndr90zuhOTDYBEomI0SZITXI`
 
 ...no, wait. Something's wrong, the ssh login doesn't work: as the game tells us, someone has modified `.bashrc` to log you out when you log in with SSH. Since we can't login with SSH, we'll try using the `-T` flag, which disables the shell:
 
@@ -21,6 +21,6 @@ Let's read `home/bandit18/readme`:
 
 `cat readme`
 
-> `cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8`
+> `KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI`
 
 

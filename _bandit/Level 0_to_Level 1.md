@@ -12,4 +12,4 @@ This will tell us there's a readme file in the riectory we're in (which is /home
 
 This will return a welcome text and the password for Level 2: 
 
-> ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+> `6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR`

@@ -10,7 +10,7 @@ After logging in with
 
 `ssh bandit16@bandit.labs.overthewire.org -p 2220`
 
-Password: `kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx`
+Password: `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`
 
 we can see that there isn't any file in the `/home/bandit16` directory. This is because, as the game tells us, we have to first find on which port (between  31000 to 32000) of the localhost machine the server is listening on, then find which of these active ports supports SSL/TLS, then submit the password for the current level to it via `openssh s_client`.
 
@@ -86,7 +86,7 @@ The syntax for our login will be:
 
 `ssh -p 2220 -i sshkey.private bandit17@bandit.labs.overthewire.org`. 
 
-owever, after doing so, our login attempt is rejected because `Permissions 0640 for 'sshkey.private' are too open.`. This means that we need to change our file's permissions with `chmod g-r sshkey.private` or `chmod 600 sshkey.private`.
+However, after doing so, our login attempt is rejected because `Permissions 0640 for 'sshkey.private' are too open.`. This means that we need to change our file's permissions with `chmod g-r sshkey.private` or `chmod 600 sshkey.private`.
 
 Then we can login into the next level again.
 

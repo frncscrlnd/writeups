@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit22@bandit.labs.overthewire.org -p 2220`
 
-Password: `tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q`
+Password: `RYVux2rHEm9tiXHmLFzuR7Vhx6AZQMEz`
 
 we find out that, just like in [Level 21 → Level 22]({{ site.baseurl }}/bandit/level-21_to_level-22), a program is running automatically at regular intervals from cron, the time-based job scheduler. We have to look through the /etc/cron.d/ directory by using `cd /etc/cron.d/`, once we're in this directory, `ls` shows something like:
 
@@ -54,4 +54,4 @@ let's read the content of our /tmp/8ca319486bfbbc3663ea0fbe81326349 file: ` cat 
 
 this will return our password:
 
-> `0Zf11ioIjMVN551jX3CmStKLYqjk54Ga`
+> `gKXDTAXnIz3OBxiPjRZ2uqutUlPZrBsw`

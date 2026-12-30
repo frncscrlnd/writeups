@@ -19,7 +19,7 @@ bandit17@bandit:~$ diff passwords.new passwords.old
 42c42
 < gvE89l3AhAhg3Mi9G2990zGnn42c8v20
 ---
-> x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
+> OQxXZjELndr90zuhOTDYBEomI0SZITXI
 ```
 
 This means that on line 42 this line
@@ -28,4 +28,4 @@ This means that on line 42 this line
 
 was replaced with this one, which is our new password:
 
-> `x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO`
+> `OQxXZjELndr90zuhOTDYBEomI0SZITXI`

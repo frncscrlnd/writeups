@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit7@bandit.labs.overthewire.org -p 2220`
 
-Password: `morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj`
+Password: `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
 
 and using `ls` we can see that in the `/bandit7` directory there's a `data.txt` file. Running `cat` on this file returns a wall of text. We can use grep to navigate through this text as we know e have to search for the word "millionth":
 
@@ -17,4 +17,4 @@ and using `ls` we can see that in the `/bandit7` directory there's a `data.txt` 
 
 This will print out the password:
 
-> `dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc`
+> `VR1ljMayciFxbnUokuQmJFw6QC9VKtub`

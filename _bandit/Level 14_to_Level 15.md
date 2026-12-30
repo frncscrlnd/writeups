@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit14@bandit.labs.overthewire.org -p 2220`
 
-Password: `MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS`
+Password: `aaWecNkG4FhxJQxz07uiwzVP6bJiYS65`
 
 we see by running `ls` that there are no files in the home directory. As the game tells us, we have to submit via netcat (`nc`) the password of the current level to port 3000 on localhost. As [Level 13 → Level 14]({{ site.baseurl }}/bandit/Level-13_to_Level-14) tells us, the password is in the /etc/bandit_pass/bandit14 directory: `cat /etc/bandit_pass/bandit14` returns: `MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS`
 
@@ -23,4 +23,4 @@ This will return:
 
 "Correct!"
 
-> `8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo`
+> `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`

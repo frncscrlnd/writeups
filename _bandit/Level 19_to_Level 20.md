@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit19@bandit.labs.overthewire.org -p 2220`
 
-Password: `cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8`
+Password: `KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI`
 
 we can see that there's a `bandit20-do` file in the `home/bandit19` directory. We have to use this setuid binary. Running `./bandit20-do` will return how: 
 
@@ -30,4 +30,4 @@ Let's use bandit20-do to run command as if we were bandit20, this means accessin
 
 this will return our password for the next level:
 
-> `0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO`
+> `4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA`

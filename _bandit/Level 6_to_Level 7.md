@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit6@bandit.labs.overthewire.org -p 2220`
 
-Password: `HWasnPhtq9AVKe0dmk45nxy20cvUa6EG`
+Password: `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW`
 
 we see, by running -ls, that no file is here. We'll have to look at the machine's root (`/`) directory with `cd /`. Just like [Level 5 → Level 6]({{ site.baseurl }}/bandit/Level-5_to_Level-6) we have some info about our target file: 
 
@@ -35,5 +35,5 @@ Let's run
 
 And we'll get the password for the next level:
 
-> `morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj`
+> `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
 

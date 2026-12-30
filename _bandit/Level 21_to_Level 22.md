@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit21@bandit.labs.overthewire.org -p 2220`
 
-Password: `EeoULMCra2q0dSkYj561DX7s1CpBuOBt`
+Password: `bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY`
 
 the game tells us to look into the `/etc/cron.d/` directory for the configuration of a scheduled job. `ls` inside this directory shows a `cronjob_bandit22` file:
 
@@ -34,4 +34,4 @@ Let's read its content:
 
 This returns our password:
 
-> `tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q`
+> `RYVux2rHEm9tiXHmLFzuR7Vhx6AZQMEz`

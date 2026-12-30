@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit9@bandit.labs.overthewire.org -p 2220`
 
-Password: `4CKMh1JI91bUIZZPXDqGanal4xvAg0JM`
+Password: `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl`
 
 and running `ls` we can see that there is a data.txt file inside the /home/bandit9 directory. The content of this file is not human readable, as we can see by running cat on it. The game also tells us our password is preceded by several = characters. 
 
@@ -21,4 +21,4 @@ Let's try this pipeline:
 
 This will return our password:
 
-> `FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey`
+> `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG`

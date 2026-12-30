@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit12@bandit.labs.overthewire.org -p 2220`
 
-Password: `7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4`
+Password: `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`
 
 and running `ls` we can see that there is a data.txt file inside the /home/bandit11 directory. As the game tells us, the file is a [hexdump](https://en.wikipedia.org/wiki/Hex_dump) of a file that's been repeatedly compressed. The game also tells us to use temporary directories or choose hard to guess directory names. We'll go with the first option: lets `cd` to `/tmp` (`cd /tmp`) and make a temporary directory with `mktemp -d`, which will return the path to the directory (e.g `/tmp/tmp.nNrWI3pdyH`). 
 
@@ -55,7 +55,7 @@ Running `xxd` on the resulting `data6.bin.out` file allows us to find out that i
 
 Running `cat data8` returns our password:
 
-`FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn`
+`qQYQiHOBPR8zR61qxYqX45quvihF2uzk`
 
 
 

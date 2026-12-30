@@ -11,7 +11,7 @@ After logging in with
 ssh bandit24@bandit.labs.overthewire.org -p 2220
 ```
 
-Password: `gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8`
+Password: `hVQMk3lJNsmQ7VF3ubyrNNBom7BOgVXv`
 
 the game tells us that a daemon is listening on port 30002 that will print back the password for bandit25 if given the password for bandit 24 followed by a 4 digit pin-code (that we will have to bruteforce). 
 
@@ -76,7 +76,7 @@ uniq -u res.txt
 ```
 Correct!
 I am the pincode checker for user bandit25. Please enter the password for user bandit24 and the secret pincode on a single line, separated by a space.
-The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+The password of user bandit25 is SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P
 ```
 
 while `uniq -u` will return:
@@ -84,9 +84,9 @@ while `uniq -u` will return:
 ```
 I am the pincode checker for user bandit25. Please enter the password for user bandit24 and the secret pincode on a single line, separated by a space.
 Correct!
-The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+The password of user bandit25 is SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P
 ```
 
 in both cases the password for our next level will be:
 
-> `iCi86ttT4KSNe1armKiwbQNmB3YJP3q4`
+> `SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P`

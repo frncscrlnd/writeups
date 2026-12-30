@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit11@bandit.labs.overthewire.org -p 2220`
 
-Password: `dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr`
+Password: `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro`
 
 and running `ls` we can see that there is a data.txt file inside the /home/bandit11 directory. As the game tells us, this text file is ROT13 encoded, a type of encoding based on the [Ceasar cipher](https://en.wikipedia.org/wiki/Caesar_cipher) that has a key value of 13. 
 We'll need to use `tr` to decode this string. 
@@ -24,4 +24,4 @@ Where 'A-Za-z' is the first set of chars, 'N-ZA-Mn-za-m' is the second and data.
 
 this will print our password:
 
-> `7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4`
+> `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`

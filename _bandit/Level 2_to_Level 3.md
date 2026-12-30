@@ -9,7 +9,7 @@ After logging in with
 
 `ssh bandit2@bandit.labs.overthewire.org -p 2220`
 
-Password: `263JGJPfgU6LtdEvgfWU1XP5yac29mFx`
+Password: `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`
 
 that the `ls` command shows a `--spaces in this filename--` file. Since we know from [Level 2]({{ site.baseurl }}/bandit/Level-1_to_Level-2), every file whose name contains a `-` must be passed as an argument only by its' full filename:
 
@@ -19,4 +19,4 @@ Well not really, as there also are some spaces inside the filename. This means w
 
 cat `./"--spaces in this filename--"` wil give us our password:
 
-> `MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx`
+> `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
