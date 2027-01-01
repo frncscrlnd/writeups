@@ -50,3 +50,5 @@ Password matches, sending next password
 On our `nc -lp 9999` terminal we'll get our password:
 
 > `bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY`
+
+[Previous]({{ site.baseurl }}/bandit/Level-19_to_Level-20) [Next]({{ site.baseurl }}/bandit/Level-21_to_Level-22)

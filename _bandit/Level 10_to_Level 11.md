@@ -16,3 +16,5 @@ and running `ls` we can see that there is a data.txt file inside the /home/bandi
 To decode from base64, simply use `base64 -d data.txt` (`-d` stands for decode). This will give us our password:
 
 > `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro`
+
+[Previous]({{ site.baseurl }}/bandit/Level-9_to_Level-10) [Next]({{ site.baseurl }}/bandit/Level-11_to_Level-12)

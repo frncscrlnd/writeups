@@ -24,3 +24,5 @@ in our case:
 Password: 
 
 > `bandit0`
+
+[Next]({{ site.baseurl }}/bandit/Level-0_to_Level_1)

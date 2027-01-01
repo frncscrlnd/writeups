@@ -16,3 +16,5 @@ and using `ls` we can see that in the /bandit8 directory there's a `data.txt` fi
 `sort data.txt | uniq -u`
 
 > `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl`
+
+[Previous]({{ site.baseurl }}/bandit/Level-7_to_Level-8) [Next]({{ site.baseurl }}/bandit/Level-9_to_Level-10)

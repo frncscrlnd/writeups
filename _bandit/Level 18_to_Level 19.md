@@ -23,4 +23,6 @@ Let's read `home/bandit18/readme`:
 
 > `KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI`
 
+[Previous]({{ site.baseurl }}/bandit/Level-17_to_Level-18) [Next]({{ site.baseurl }}/bandit/Level-19_to_Level-20)
+
 

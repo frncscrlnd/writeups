@@ -32,3 +32,5 @@ Then we just need to follow the instruction given by the game and read the conte
 This will give us the password for the next level:
 
 > `aaWecNkG4FhxJQxz07uiwzVP6bJiYS65`
+
+[Previous]({{ site.baseurl }}/bandit/Level-12_to_Level-13) [Next]({{ site.baseurl }}/bandit/Level-14_to_Level-15)

@@ -24,3 +24,5 @@ This will return:
 "Correct!"
 
 > `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`
+
+[Previous]({{ site.baseurl }}/bandit/Level-13_to_Level-14) [Next]({{ site.baseurl }}/bandit/Level-15_to_Level-16)

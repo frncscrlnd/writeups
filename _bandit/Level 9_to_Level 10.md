@@ -22,3 +22,5 @@ Let's try this pipeline:
 This will return our password:
 
 > `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG`
+
+[Previous]({{ site.baseurl }}/bandit/Level-8_to_Level-9) [Next]({{ site.baseurl }}/bandit/Level-10_to_Level-11)

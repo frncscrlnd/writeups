@@ -93,3 +93,5 @@ This will return:
 > `82NkymblpGBYmIXG6ZQ8YldBYstHpfUf`
 
 Which is user `bandit31`'s password.
+
+[Previous]({{ site.baseurl }}/bandit/Level-29_to_Level-30) [Next]({{ site.baseurl }}/bandit/Level-31_to_Level-32)

@@ -37,3 +37,4 @@ And we'll get the password for the next level:
 
 > `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
 
+[Previous]({{ site.baseurl }}/bandit/Level-5_to_Level-6) [Next]({{ site.baseurl }}/bandit/Level-7_to_Level-8)

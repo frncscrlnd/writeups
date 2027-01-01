@@ -31,3 +31,5 @@ Let's use bandit20-do to run command as if we were bandit20, this means accessin
 this will return our password for the next level:
 
 > `4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA`
+
+[Previous]({{ site.baseurl }}/bandit/Level-18_to_Level-19) [Next]({{ site.baseurl }}/bandit/Level-20_to_Level-21)

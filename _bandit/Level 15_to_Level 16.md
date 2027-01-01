@@ -18,3 +18,5 @@ we can see, by running, `ls`, that the /home/bandit15 directory is empty. this i
 We can then submit our password. This will return the password fo the next level:
 
 > `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`
+
+[Previous]({{ site.baseurl }}/bandit/Level-14_to_Level-15) [Next]({{ site.baseurl }}/bandit/Level-16_to_Level-17)

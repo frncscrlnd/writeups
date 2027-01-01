@@ -155,3 +155,5 @@ cat /etc/bandit_pass/bandit33
 which will be:
 
 >`u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM`
+
+[Previous]({{ site.baseurl }}/bandit/Level-31_to_Level-32)

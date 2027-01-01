@@ -18,3 +18,5 @@ and using `ls` we can see that in the `/bandit7` directory there's a `data.txt` 
 This will print out the password:
 
 > `VR1ljMayciFxbnUokuQmJFw6QC9VKtub`
+
+[Previous]({{ site.baseurl }}/bandit/Level-6_to_Level-7) [Next]({{ site.baseurl }}/bandit/Level-8_to_Level-9)

@@ -142,3 +142,5 @@ remote:
 This means that the password for user bandit32 is:
 
 >`pWuj5jBQ6IgV0NXwiH6g1pXRF8S1YvbT`
+
+[Previous]({{ site.baseurl }}/bandit/Level-30_to_Level-31) [Next]({{ site.baseurl }}/bandit/Level-32_to_Level-33)

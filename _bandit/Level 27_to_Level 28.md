@@ -29,3 +29,5 @@ The password to the next level is:
 ```
 
 > `y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ`
+
+[Previous]({{ site.baseurl }}/bandit/Level-26_to_Level-27) [Next]({{ site.baseurl }}/bandit/Level-28_to_Level-29)

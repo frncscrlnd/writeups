@@ -84,3 +84,5 @@ index 7ba2d2f..42331d9 100644
 This meand that the password for user `bandit29` is
 
 > `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
+
+[Previous]({{ site.baseurl }}/bandit/Level-27_to_Level-28) [Next]({{ site.baseurl }}/bandit/Level-29_to_Level-30)

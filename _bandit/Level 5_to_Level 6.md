@@ -26,3 +26,5 @@ This will only return files (`-type f`) that are 1033bytes (`-size 1033c`) in si
 By using `cat` on `inhere/maybehere07/.file2` we can see that the password is:
 
 > `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW`
+
+[Previous]({{ site.baseurl }}/bandit/Level-4_to_Level-5) [Next]({{ site.baseurl }}/bandit/Level-6_to_Level-7)

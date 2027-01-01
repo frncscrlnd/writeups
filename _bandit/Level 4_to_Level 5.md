@@ -36,3 +36,5 @@ bandit4@bandit:~/inhere$ cat ./-file*
 �C�m�MU0�;${���%��o���P�h"�+�W|�dߘ��e�k��>�;w��
                                                �_Yٶy���
 ```
+
+[Previous]({{ site.baseurl }}/bandit/Level-3_to_Level-4) [Next]({{ site.baseurl }}/bandit/Level-5_to_Level-6)

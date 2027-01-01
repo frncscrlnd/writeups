@@ -35,3 +35,5 @@ Let's read its content:
 This returns our password:
 
 > `RYVux2rHEm9tiXHmLFzuR7Vhx6AZQMEz`
+
+[Previous]({{ site.baseurl }}/bandit/Level-20_to_Level-21) [Next]({{ site.baseurl }}/bandit/Level-22_to_Level-23)

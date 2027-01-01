@@ -21,3 +21,5 @@ This command tells us there is a `...Hiding-From-You` file in this directory; le
 The password is:
 
 > `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`
+
+[Previous]({{ site.baseurl }}/bandit/Level-2_to_Level-3) [Next]({{ site.baseurl }}/bandit/Level-4_to_Level-5)

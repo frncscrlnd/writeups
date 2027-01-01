@@ -20,3 +20,5 @@ Well not really, as there also are some spaces inside the filename. This means w
 cat `./"--spaces in this filename--"` wil give us our password:
 
 > `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
+
+[Previous]({{ site.baseurl }}/bandit/Level-1_to_Level-2) [Next]({{ site.baseurl }}/bandit/Level-3_to_Level-4)

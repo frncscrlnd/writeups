@@ -16,3 +16,5 @@ we'll see that typing the `ls` command lists a "-" file. Since the `-` character
 By typing `cat ./-` we can unlock the password for the next level:
 
 > `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`
+
+[Previous]({{ site.baseurl }}/bandit/Level-0_to_Level-1) [Next]({{ site.baseurl }}/bandit/Level-2_to_Level-3)

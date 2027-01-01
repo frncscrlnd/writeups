@@ -90,3 +90,5 @@ The password of user bandit25 is SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P
 in both cases the password for our next level will be:
 
 > `SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P`
+
+[Previous]({{ site.baseurl }}/bandit/Level-23_to_Level-24) [Next]({{ site.baseurl }}/bandit/Level-25_to_Level-26)

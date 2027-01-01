@@ -25,3 +25,5 @@ Where 'A-Za-z' is the first set of chars, 'N-ZA-Mn-za-m' is the second and data.
 this will print our password:
 
 > `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`
+
+[Previous]({{ site.baseurl }}/bandit/Level-10_to_Level-11) [Next]({{ site.baseurl }}/bandit/Level-12_to_Level-13)

@@ -29,3 +29,5 @@ This means that on line 42 this line
 was replaced with this one, which is our new password:
 
 > `OQxXZjELndr90zuhOTDYBEomI0SZITXI`
+
+[Previous]({{ site.baseurl }}/bandit/Level-16_to_Level-17) [Next]({{ site.baseurl }}/bandit/Level-18_to_Level-19)

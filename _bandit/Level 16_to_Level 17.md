@@ -91,3 +91,5 @@ However, after doing so, our login attempt is rejected because `Permissions 0640
 Then we can login into the next level again.
 
 > `ssh -p 2220 -i sshkey.private bandit17@bandit.labs.overthewire.org`
+
+[Previous]({{ site.baseurl }}/bandit/Level-15_to_Level-16) [Next]({{ site.baseurl }}/bandit/Level-17_to_Level-18)

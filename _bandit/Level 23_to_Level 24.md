@@ -70,3 +70,5 @@ Now we need to move the script into `/var/spool/bandit24/foo`: `cp password.sh /
 After doing this, we just need to check the password.sh file (`cat password.sh`) until we get the password:
 
 > `hVQMk3lJNsmQ7VF3ubyrNNBom7BOgVXv`
+
+[Previous]({{ site.baseurl }}/bandit/Level-22_to_Level-23) [Next]({{ site.baseurl }}/bandit/Level-24_to_Level-25)

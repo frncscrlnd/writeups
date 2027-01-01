@@ -55,3 +55,5 @@ let's read the content of our /tmp/8ca319486bfbbc3663ea0fbe81326349 file: ` cat 
 this will return our password:
 
 > `gKXDTAXnIz3OBxiPjRZ2uqutUlPZrBsw`
+
+[Previous]({{ site.baseurl }}/bandit/Level-21_to_Level-22) [Next]({{ site.baseurl }}/bandit/Level-23_to_Level-24)

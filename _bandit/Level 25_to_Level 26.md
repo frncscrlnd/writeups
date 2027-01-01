@@ -199,3 +199,5 @@ cat /etc/bandit_pass/bandit26
 This will return:
 
 >`jHdv2ELQhT22BkprMNDjybZDAkw1zeBJ`
+
+[Previous]({{ site.baseurl }}/bandit/Level-24_to_Level-25) [Next]({{ site.baseurl }}/bandit/Level-26_to_Level-27)

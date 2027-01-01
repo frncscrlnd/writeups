@@ -111,3 +111,5 @@ Some notes for bandit30 of bandit.
 This means that bandit30's password is:
 
 > `jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX`
+
+[Previous]({{ site.baseurl }}/bandit/Level-28_to_Level-29) [Next]({{ site.baseurl }}/bandit/Level-30_to_Level-31)
