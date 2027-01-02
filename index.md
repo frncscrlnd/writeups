@@ -139,7 +139,7 @@ summary:hover{
 <details>
   <summary>> show/hide</summary>
 	<details>
-	  <summary>> Bandit</summary>
+	  <summary>&nbsp;&nbsp;&nbsp;&nbsp;>> Bandit</summary>
 	  <ul>
 		{% assign sorted_bandit = site.bandit | sort: "order" %}
 		{% for page in sorted_bandit %}
