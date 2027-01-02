@@ -135,9 +135,9 @@ summary:hover{
     {% endfor %}
 </details>
 <hr>
-## [Bandit (OverTheWire)](https://overthewire.org/wargames/bandit/)
+## [OverTheWire](https://overthewire.org/wargames/)
 <details>
-  <summary>> show/hide</summary>
+  <summary>> Bandit</summary>
   <ul>
     {% assign sorted_bandit = site.bandit | sort: "order" %}
     {% for page in sorted_bandit %}
