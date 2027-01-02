@@ -137,13 +137,16 @@ summary:hover{
 <hr>
 ## [OverTheWire](https://overthewire.org/wargames/)
 <details>
-  <summary>> Bandit</summary>
-  <ul>
-    {% assign sorted_bandit = site.bandit | sort: "order" %}
-    {% for page in sorted_bandit %}
-      <li><a href="{{ site.baseurl }}{{ page.url }}">{{ page.title }}</a></li>
-    {% endfor %}
-  </ul>
+  <summary>> show/hide</summary>
+	<details>
+	  <summary>> Bandit</summary>
+	  <ul>
+		{% assign sorted_bandit = site.bandit | sort: "order" %}
+		{% for page in sorted_bandit %}
+		  <li><a href="{{ site.baseurl }}{{ page.url }}">{{ page.title }}</a></li>
+		{% endfor %}
+	  </ul>
+	</details>
 </details>
 <hr>
 ## [LetsDefend](https://letsdefend.io/)
