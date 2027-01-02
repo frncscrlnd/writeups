@@ -4,7 +4,7 @@ title: Level 0
 order: 0
 ---
 
-Welcome to this series of write‑ups covering the Bandit challenges from OverTheWire — a great playground for anyone wanting to sharpen their command line skills, explore Linux fundamentals, and deepen their understanding of basic security concepts.
+Welcome to this series of write‑ups covering the Bandit challenges from OverTheWire, a great playground for anyone wanting to sharpen their command line skills, explore Linux fundamentals, and deepen their understanding of basic security concepts.
 
 Bandit is designed to teach you by doing: you connect over SSH, inspect directories, examine hidden files, work with permissions, piping, and other tools of the trade. Each level supplies new puzzles that gradually build on what you’ve already experienced, reinforcing your knowledge through hands‑on practice.
 
